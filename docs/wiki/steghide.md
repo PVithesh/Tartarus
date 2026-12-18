@@ -51,4 +51,4 @@ In **TARTARUS**, the upload workflow accepts an image alongside an optional pass
 
 - Steghide Official Manual: https://steghide.sourceforge.net/documentation/manpage.php
 - HackTricks - Stego Tricks: https://book.hacktricks.wiki/en/crypto-and-stego/stego-tricks.html
-- CTF101 - Steganography: https://ctf101.org/forensics/what-is-stego/
+- CTF101 - Steganography: https://ctf101.org/forensics/what-is-stegonagraphy/
