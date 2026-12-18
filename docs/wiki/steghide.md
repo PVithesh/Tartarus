@@ -26,11 +26,12 @@ Cover File (JPEG/BMP) ---> Pseudo-random Graph Matching ---> Stego File
 Basic usage from the command line:
 
 ```bash
-# Hide secret.txt inside cover.jpg
-steghide embed -cf cover.jpg -ef secret.txt -p mypassphrase
+# Hide secret.txt inside cover.jpg and save to a separate stego.jpg file
+# (Omitting -sf modifies cover.jpg in place)
+steghide embed -cf cover.jpg -ef secret.txt -sf stego.jpg -p mypassphrase
 
-# Extract hidden data (use -p "" to test an empty passphrase)
-steghide extract -sf cover.jpg -p mypassphrase
+# Extract hidden data from stego.jpg (use -p "" to test an empty passphrase)
+steghide extract -sf stego.jpg -p mypassphrase
 ```
 
 ## How to detect it?
@@ -50,4 +51,4 @@ In **TARTARUS**, the upload workflow accepts an image alongside an optional pass
 
 - Steghide Official Manual: https://steghide.sourceforge.net/documentation/manpage.php
 - HackTricks - Stego Tricks: https://book.hacktricks.wiki/en/crypto-and-stego/stego-tricks.html
-- CTF101 - Steganography: https://ctf101.org/forensics/what-is-steganography/
+- CTF101 - Steganography: https://ctf101.org/forensics/what-is-stego/
